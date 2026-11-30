@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fabio-gravity.github.io/Univers_3d.sn/sitemap.xml
